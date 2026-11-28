@@ -1,0 +1,5 @@
+# Optional: speech intelligibility score for radio lines (tools/radio_stoi.py).
+numpy
+scipy
+soundfile
+pystoi

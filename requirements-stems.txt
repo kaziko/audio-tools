@@ -1,0 +1,6 @@
+# Stem extraction (tools/split_stems.py). Tested with Python 3.10 and these exact versions.
+# Put it in its own venv: python3.10 -m venv .venv-stems
+torch==2.5.1
+torchaudio==2.5.1
+demucs==4.0.1
+numpy

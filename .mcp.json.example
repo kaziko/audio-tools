@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "audacity": {
+      "type": "stdio",
+      "command": "/absolute/path/to/Audacity-MCP/.venv/bin/audacity-mcp",
+      "args": [],
+      "env": {}
+    }
+  }
+}

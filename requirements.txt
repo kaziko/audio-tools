@@ -1,0 +1,4 @@
+# Core tools (everything except stems and STOI). Python 3.10 or newer.
+numpy
+scipy
+soundfile
