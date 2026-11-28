@@ -7,7 +7,10 @@ Small command-line tools to make game audio with an AI coding agent:
   * split a song into stems (drums, bass, other, vocals) and fix the mix
   * make a seamless loop of a music track for a game
   * turn a clean voice line into a military radio voice (clear or damaged)
-  * make a target-lock ("lock-on") sound effect in code
+  * make a target-lock ("lock-on") sound effect in code. You can ask the
+    agent to make other sound effects in code the same way, or to rebuild
+    a sound you like from its measured pattern (pitch, timing, length;
+    never copy its audio). Experiment with your agent.
   * measure loudness, peaks, tempo and high-end problems
 
 You do not need to know audio engineering. You talk to the agent. The agent
